@@ -1,3 +1,6 @@
+/*Code modified by Carlos Jarro
+The goal of this code is to provide an initial template for 
+display usage when connected to an I2C adapter*/
 #include <LiquidCrystal_I2C.h>
 
 LiquidCrystal_I2C lcd(0x27, 16, 2);
